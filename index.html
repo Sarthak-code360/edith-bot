@@ -71,5 +71,12 @@
 <span class="r">- sleep schedule ........ 404 not found</span></pre>
   <footer><span>Edith: Even Dead, I'm The Hero. A personal agent, built in public.</span><a href="https://github.com/Sarthak-code360/edith-bot">Source on GitHub</a></footer>
 </main>
+<script>
+/* private entrance: tap the logo 3 times quickly, or type "edith" */
+(function(){var n=0,t,k='';var go=function(){location.href='app/';};
+var logo=document.querySelector('header img');
+if(logo)logo.addEventListener('click',function(){n++;clearTimeout(t);if(n>=3){n=0;go();}else t=setTimeout(function(){n=0;},700);});
+document.addEventListener('keydown',function(e){if(e.target.closest&&e.target.closest('input,textarea'))return;k=(k+(e.key||'')).slice(-5).toLowerCase();if(k==='edith')go();});})();
+</script>
 </body>
 </html>

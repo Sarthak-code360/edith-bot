@@ -1,0 +1,1 @@
+{"name":"Edith","short_name":"Edith","description":"Your friendly neighbourhood productivity OS","start_url":"./","display":"standalone","orientation":"portrait-primary","background_color":"#0c0a0b","theme_color":"#141012","icons":[{"src":"favicon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}],"scope":"./"}
